@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+deepface
+opencv-python
+tensorflow==2.13.0
+python-multipart
+
